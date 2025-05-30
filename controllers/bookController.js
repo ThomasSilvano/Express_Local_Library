@@ -83,13 +83,13 @@ exports.book_create_get = asyncHandler(async (req, res, next) => {
 // Nel controller book_controller.js
 const { body, validationResult } = require('express-validator');
 
-// Validation rules
+/*
 body('comment')
   .optional({ checkFalsy: true })
   .trim()
   .isLength({ min: 20, max: 120 })
   .withMessage('Il commento deve essere tra 20 e 120 caratteri.'),
-  
+  */
 // Handle book create on POST.
 exports.book_create_post = [
   // Convert the genre to an array.
